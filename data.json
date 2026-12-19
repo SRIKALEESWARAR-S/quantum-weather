@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T06:47:50.553042+00:00",
-  "generated_for_date": "2026-12-18",
+  "updated_at": "2026-12-19T06:30:51.786198+00:00",
+  "generated_for_date": "2026-12-19",
   "status": "partial",
   "astro": [
     {
@@ -694,9 +694,9 @@
     "device": "default.qubit",
     "mode": "classical simulation of a quantum circuit",
     "title": "Two-qubit entanglement experiment",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "description": "Prepare a parameterized qubit, apply a Hadamard gate, entangle the pair with CNOT, then estimate basis-state probabilities and the Pauli-Z expectation value.",
-    "theta_radians": 0.6738,
+    "theta_radians": 0.8988,
     "shots": 1000,
     "basis_states": [
       "|00⟩",
@@ -705,13 +705,13 @@
       "|11⟩"
     ],
     "probabilities": [
-      0.429,
-      0.453,
-      0.063,
-      0.055
+      0.414,
+      0.416,
+      0.078,
+      0.092
     ],
-    "z_expectation": 0.772,
-    "circuit_text": "0: ──RY(0.67)─╭●───────────┤ ╭Probs  <Z>\n1: ──H────────╰X──RZ(0.35)─┤ ╰Probs     ",
+    "z_expectation": 0.65,
+    "circuit_text": "0: ──RY(0.90)─╭●───────────┤ ╭Probs  <Z>\n1: ──H────────╰X──RZ(0.35)─┤ ╰Probs     ",
     "source": "PennyLane simulator",
     "url": "https://pennylane.ai/"
   },
@@ -724,13 +724,17 @@
     "nasa_apod": false,
     "arxiv_astro": true,
     "arxiv_quantum": true,
-    "weather": true,
+    "weather": false,
     "pennylane": true
   },
   "errors": [
     {
       "source": "NASA APOD",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=20)"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY"
+    },
+    {
+      "source": "Weather",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
     }
   ]
 }
